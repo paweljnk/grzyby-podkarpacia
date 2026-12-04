@@ -1,0 +1,376 @@
+{
+ "pakiet": "baza",
+ "wygenerowano_utc": "2026-12-04T02:58:41+00:00",
+ "wersja": 2,
+ "tabele": {
+  "ref.obszar_pilotazowy": {
+   "pliki": [
+    {
+     "plik": "ref.obszar_pilotazowy.part001.copy.gz",
+     "sha256": "923a2fce4b51aa795883b2dd04d8d2c4c2b322abb00e4fbfb9b0a11e80ed28f9"
+    }
+   ],
+   "kolumny": [
+    "id",
+    "nazwa",
+    "typ_terenu",
+    "geom_origin",
+    "geom"
+   ],
+   "uproszczenie_m": 5.0
+  },
+  "ref.wojewodztwo": {
+   "pliki": [
+    {
+     "plik": "ref.wojewodztwo.part001.copy.gz",
+     "sha256": "16dfeca9e0eb944b5afdd22f89be4a8ab3dde589bc48d503bd4243ea1f020f7d"
+    }
+   ],
+   "kolumny": [
+    "id",
+    "source_id",
+    "teryt",
+    "nazwa",
+    "attrs",
+    "geom"
+   ],
+   "uproszczenie_m": 5.0
+  },
+  "ref.nadlesnictwo": {
+   "pliki": [
+    {
+     "plik": "ref.nadlesnictwo.part001.copy.gz",
+     "sha256": "58f24d179fd509ef883a357fd9b815f3fc815402d971c66ef2ef973edbbc3565"
+    }
+   ],
+   "kolumny": [
+    "kod",
+    "nazwa",
+    "rdlp_kod",
+    "powierzchnia_ha",
+    "w_wojewodztwie_ha",
+    "geom"
+   ],
+   "uproszczenie_m": 5.0
+  },
+  "forest.wydzielenie": {
+   "pliki": [
+    {
+     "plik": "forest.wydzielenie.part001.copy.gz",
+     "sha256": "81f0a7137641389b17bf7ade4a9638036bc8c3327c1e3915088f4ec4d5657aef"
+    },
+    {
+     "plik": "forest.wydzielenie.part002.copy.gz",
+     "sha256": "f6083c05b27094a96e27d8ee5ab7826fdaf618f0ef13f4c85bf7a91767791876"
+    }
+   ],
+   "kolumny": [
+    "id",
+    "source_id",
+    "external_id",
+    "obszar_id",
+    "adres_lesny",
+    "gatunek_panujacy",
+    "gatunek_panujacy_pochodzenie",
+    "udzial_gatunkow",
+    "udzial_gatunkow_pochodzenie",
+    "wiek",
+    "wiek_pochodzenie",
+    "typ_siedliskowy",
+    "typ_siedliskowy_pochodzenie",
+    "gleba",
+    "gleba_pochodzenie",
+    "attrs",
+    "geom",
+    "imported_at",
+    "zarzad",
+    "wlasnosc",
+    "nadl_kod",
+    "rok_danych",
+    "w_wojewodztwie_frac",
+    "udzial_panujacego",
+    "udzial_panujacego_pochodzenie",
+    "gleba_gatunek",
+    "uwilgotnienie_kod",
+    "siedlisko_zrodlo",
+    "siedlisko_rok",
+    "siedlisko_pokrycie",
+    "ph_model",
+    "ph_q05",
+    "ph_q95",
+    "ph_pochodzenie",
+    "klasa_danych"
+   ],
+   "uproszczenie_m": 1.0
+  },
+  "terrain.wydzielenie_teren": {
+   "pliki": [
+    {
+     "plik": "terrain.wydzielenie_teren.part001.copy.gz",
+     "sha256": "105e94ee0bd1cbcbef9db8795a7453d3efaa76178be825dbe466cce7482753c0"
+    }
+   ],
+   "kolumny": [
+    "wydzielenie_id",
+    "dem_source_id",
+    "rozdzielczosc_m",
+    "n_pikseli",
+    "wys_min",
+    "wys_sr",
+    "wys_max",
+    "nachylenie_sr_deg",
+    "nachylenie_max_deg",
+    "ekspozycja_sr_deg",
+    "ekspozycja_klasa",
+    "pochodzenie"
+   ],
+   "uproszczenie_m": null
+  },
+  "terrain.raster": {
+   "pliki": [
+    {
+     "plik": "terrain.raster.part001.copy.gz",
+     "sha256": "39dc0d09414b3658e6e30a45cf11fe98ef6ac4ef50f3ffa08e44eb2dfa3650a1"
+    }
+   ],
+   "kolumny": [
+    "id",
+    "source_id",
+    "obszar_id",
+    "warstwa",
+    "sciezka",
+    "crs",
+    "rozdzielczosc_m",
+    "szerokosc_px",
+    "wysokosc_px",
+    "n_nodata",
+    "stat_min",
+    "stat_max",
+    "stat_sr",
+    "zasieg",
+    "pochodzenie"
+   ],
+   "uproszczenie_m": null
+  },
+  "weather.komorka": {
+   "pliki": [
+    {
+     "plik": "weather.komorka.part001.copy.gz",
+     "sha256": "913bc6e766104739e3060d0876ea72c563517b4cbb23f454198274e960e9068f"
+    }
+   ],
+   "kolumny": [
+    "id",
+    "lat",
+    "lon",
+    "krok_st",
+    "geom"
+   ],
+   "uproszczenie_m": null
+  },
+  "forest.wydzielenie_komorka": {
+   "pliki": [
+    {
+     "plik": "forest.wydzielenie_komorka.part001.copy.gz",
+     "sha256": "10c653878197ada2b3ddfd91a3f84ae2134216a9bb16eb0c7fcdde661b96bbf4"
+    }
+   ],
+   "kolumny": [
+    "wydzielenie_id",
+    "komorka_id"
+   ],
+   "uproszczenie_m": null
+  },
+  "protection.forma_ochrony": {
+   "pliki": [
+    {
+     "plik": "protection.forma_ochrony.part001.copy.gz",
+     "sha256": "1d0d35072cf7707f36479048ecf57fc8c726ecc830725c1ae231900d5082017a"
+    }
+   ],
+   "kolumny": [
+    "id",
+    "source_id",
+    "warstwa",
+    "rodzaj",
+    "nazwa",
+    "kod",
+    "attrs",
+    "geom"
+   ],
+   "uproszczenie_m": null
+  },
+  "coverage.siatka": {
+   "pliki": [
+    {
+     "plik": "coverage.siatka.part001.copy.gz",
+     "sha256": "2af00969d7de4605b27538de63a8e3a773813c6358a1462bcdc067587638a696"
+    }
+   ],
+   "kolumny": [
+    "ix",
+    "iy",
+    "las_ref_ha",
+    "bdl_ha",
+    "bdl_pelniejsze_ha",
+    "klasa",
+    "geom"
+   ],
+   "uproszczenie_m": null
+  }
+ },
+ "wiersze": {
+  "ref.obszar_pilotazowy": 1,
+  "ref.wojewodztwo": 1,
+  "ref.nadlesnictwo": 38,
+  "forest.wydzielenie": 244533,
+  "terrain.wydzielenie_teren": 244533,
+  "terrain.raster": 3,
+  "weather.komorka": 268,
+  "forest.wydzielenie_komorka": 244533,
+  "protection.forma_ochrony": 0,
+  "coverage.siatka": 17907
+ },
+ "importy": [
+  {
+   "source_id": "bdl_rest",
+   "target": "access.zakaz",
+   "area": "podkarpackie",
+   "status": "ok",
+   "records": 0,
+   "finished_at": "2026-12-04 02:52:33.833908+00:00",
+   "message": null
+  },
+  {
+   "source_id": "bdl_rest",
+   "target": "forest.siedlisko",
+   "area": "podkarpackie",
+   "status": "ok",
+   "records": 97842,
+   "finished_at": "2026-12-04 02:50:47.488118+00:00",
+   "message": null
+  },
+  {
+   "source_id": "bdl_rest",
+   "target": "forest.wydzielenie",
+   "area": "LP",
+   "status": "ok",
+   "records": 99412,
+   "finished_at": "2026-12-04 02:37:36.176158+00:00",
+   "message": null
+  },
+  {
+   "source_id": "bdl_rest",
+   "target": "forest.wydzielenie",
+   "area": "poza_LP",
+   "status": "ok",
+   "records": 145121,
+   "finished_at": "2026-12-04 02:44:33.407421+00:00",
+   "message": null
+  },
+  {
+   "source_id": "bdl_rest",
+   "target": "forest.wydzielenie.gleba",
+   "area": "podkarpackie",
+   "status": "ok",
+   "records": 80948,
+   "finished_at": "2026-12-04 02:50:47.489802+00:00",
+   "message": null
+  },
+  {
+   "source_id": "bdl_rest",
+   "target": "ref.nadlesnictwo",
+   "area": "podkarpackie",
+   "status": "ok",
+   "records": 38,
+   "finished_at": "2026-12-04 02:33:32.050997+00:00",
+   "message": null
+  },
+  {
+   "source_id": "copernicus_dem_glo30",
+   "target": "terrain.raster",
+   "area": "podkarpackie",
+   "status": "ok",
+   "records": 3,
+   "finished_at": "2026-12-04 02:53:26.234630+00:00",
+   "message": null
+  },
+  {
+   "source_id": "copernicus_dem_glo30",
+   "target": "terrain.wydzielenie_teren",
+   "area": "podkarpackie",
+   "status": "ok",
+   "records": 244533,
+   "finished_at": "2026-12-04 02:56:36.616924+00:00",
+   "message": null
+  },
+  {
+   "source_id": "esa_worldcover_2021",
+   "target": "coverage.siatka",
+   "area": "podkarpackie",
+   "status": "ok",
+   "records": 17907,
+   "finished_at": "2026-12-04 02:57:25.753069+00:00",
+   "message": null
+  },
+  {
+   "source_id": "pokrycie",
+   "target": "coverage.siatka",
+   "area": "podkarpackie",
+   "status": "ok",
+   "records": 17907,
+   "finished_at": "2026-12-04 02:57:55.754453+00:00",
+   "message": null
+  },
+  {
+   "source_id": "prg_wojewodztwa",
+   "target": "ref.wojewodztwo",
+   "area": "podkarpackie",
+   "status": "ok",
+   "records": 1,
+   "finished_at": "2026-12-04 02:33:25.530058+00:00",
+   "message": null
+  },
+  {
+   "source_id": "soilgrids",
+   "target": "forest.wydzielenie.ph",
+   "area": "podkarpackie",
+   "status": "ok",
+   "records": 243640,
+   "finished_at": "2026-12-04 02:57:13.713026+00:00",
+   "message": null
+  }
+ ],
+ "atrybucja": [
+  {
+   "id": "bdl_ogcapi",
+   "nazwa": "Bank Danych o Lasach — OGC API",
+   "licencja": "CC BY 4.0 (OpenAPI usługi: info.license)",
+   "atrybucja": "Bank Danych o Lasach (BULiGL / Lasy Państwowe), CC BY 4.0"
+  },
+  {
+   "id": "open_meteo_archive",
+   "nazwa": "Open-Meteo Historical Weather API (ERA5 / ERA5-Land)",
+   "licencja": "dane CC BY 4.0; darmowe API niekomercyjnie (10 000 wywołań/dzień)",
+   "atrybucja": "Weather data by Open-Meteo.com; Copernicus Climate Change Service"
+  },
+  {
+   "id": "open_meteo_forecast",
+   "nazwa": "Open-Meteo Forecast API",
+   "licencja": "dane CC BY 4.0 (także komercyjnie z oznaczeniem); darmowe API tylko do użytku niekomercyjnego: 10 000 wywołań/dzień, 5 000/h, bez gwarancji dostępności; użycie komercyjne wymaga płatnego API",
+   "atrybucja": "Weather data by Open-Meteo.com"
+  },
+  {
+   "id": "copernicus_dem_glo30",
+   "nazwa": "Copernicus DEM GLO-30 Public (COG na AWS Open Data)",
+   "licencja": "Copernicus DEM — licencja GLO-30 Public (bezpłatna, z obowiązkiem oznaczenia)",
+   "atrybucja": "© DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved"
+  },
+  {
+   "id": "prg_wojewodztwa",
+   "nazwa": "PRG — Państwowy Rejestr Granic (granice województw)",
+   "licencja": "dane otwarte GUGiK (ustawa Prawo geodezyjne i kartograficzne, bezpłatne udostępnianie PRG)",
+   "atrybucja": "Główny Urząd Geodezji i Kartografii"
+  }
+ ]
+}
